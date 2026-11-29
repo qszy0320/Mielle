@@ -1,0 +1,6 @@
+{
+  "name": "墨阁",
+  "description": "墨阁 — 极简黑白灰 AI 小说创作与沉浸式阅读器，支持多中转站直连、流式续写、真实阅读统计与本地持久化。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
